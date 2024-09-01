@@ -1,0 +1,14 @@
+@import '../../node_modules/bootstrap/scss/bootstrap';
+@import '../../node_modules/bootstrap-icons/font/bootstrap-icons.css';
+
+@import './variables.scss';
+@import './header.scss';
+@import './carousel.scss';
+
+body {
+    background-color: rgb(176, 176, 176);
+}
+
+.main-content {
+    width: 100%;
+}

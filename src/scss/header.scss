@@ -1,0 +1,21 @@
+:root {
+    --header-max-height: #{$header-max-height};
+}
+
+:root [data-bs-theme="light"] {
+    .header-themed {
+        color: color-contrast($light) if($enable-important-utilities, !important, null);
+        background-color: RGBA(var(--bs-light-rgb), var(--#{$prefix}bg-opacity, 1)) if($enable-important-utilities, !important, null);
+    }
+}
+
+:root [data-bs-theme="dark"] {
+    .header-themed {
+        color: color-contrast($dark) if($enable-important-utilities, !important, null);
+        background-color: RGBA(var(--bs-dark-rgb), var(--#{$prefix}bg-opacity, 1)) if($enable-important-utilities, !important, null);
+    }
+}
+
+header {
+    max-height: var(--header-max-height);
+}
