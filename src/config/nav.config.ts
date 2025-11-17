@@ -3,7 +3,7 @@ import { INavItem } from "@/types/common.type";
 export const NavMenus: INavItem[] = [
   {
     title: "Home",
-    path: "#"
+    path: "#welcome"
   },
   {
     title: "Acerca de mi",

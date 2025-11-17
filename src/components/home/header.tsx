@@ -27,7 +27,7 @@ const Header: FunctionComponent<HeaderProps> = ({ logo, menus }) => {
           <MdiMenu onClick={toggleMenu} className="text-3xl self-center" />
         </div>
       </section>
-      <MobileMenu menus={menus} visible={showMenu} />
+      <MobileMenu menus={menus} visible={showMenu} closeCallback={() => setShowMenu(false)} />
     </main>
   );
 }

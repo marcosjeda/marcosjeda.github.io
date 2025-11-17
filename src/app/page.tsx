@@ -5,15 +5,18 @@ import { Welcome } from "@/components/home/welcome";
 import { NavMenus } from "@/config/nav.config";
 import { Skills } from "@/components/home/skills";
 import Footer from "@/components/home/footer";
+import { Fragment } from "react";
 
 export default function Home() {
   return (
-    <main className="h-screen w-full">
-      <Header menus={NavMenus} logo={<img src={"/img/logo.png"} className="w-[200px]"/>} />
-      <Welcome />
-      <AboutMe />
-      <Experience />
-      <Skills />
-      <Footer links={NavMenus} />
-    </main>);
+    <Fragment>
+      <Header menus={NavMenus} logo={<img src={"/img/logo.png"} className="w-[200px]" />} />
+      <main className="h-screen w-full overflow-y-scroll scroll-smooth">
+        <Welcome />
+        <AboutMe />
+        <Experience />
+        <Skills />
+        <Footer links={NavMenus} />
+      </main>
+    </Fragment>);
 }

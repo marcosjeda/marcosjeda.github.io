@@ -23,7 +23,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="es">
       <head>
         <link rel="icon" href="/logo-marcosjeda.svg" sizes="any" />
         <link

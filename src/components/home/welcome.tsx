@@ -1,14 +1,14 @@
 import { redesSociales } from "@/config/rrss.config";
 import FloatingButton from "../buttons/FloatingButton";
 import { MdiArrowDown } from "../icons/MdiArrowDown";
-import { MdiGithubBox } from "../icons/MdiGithubBox";
-import { MdiLinkedin } from "../icons/MdiLinkedin";
 
 export const Welcome = () => {
   return (
     <main
+      id="welcome"
       className="w-full 
         h-dvh
+        lg:h-screen
         flex
         flex-col
         justify-between
