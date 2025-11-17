@@ -1,0 +1,13 @@
+services:
+  marcosjeda:
+    container_name: marcosjeda
+    image: marcosjeda
+    ports:
+      - "1010:80"
+    networks:
+      - nginx-network
+
+networks:
+  nginx-network:
+    name: nginx-network
+    external: true
