@@ -9,12 +9,14 @@ export const Experience = () => {
         min-h-screen pt-header px-12 bg-gradient-to-bl from-blue-900 to-purple-950 flex flex-col justify-center items-center">
       <section className="w-full xl:w-[60vw] p-2">
         <h1 className="text-2xl">Educación</h1>
-        <Timeline items={itemsEducacion}></Timeline>
+        <Timeline className="hidden md:flex" display="horizontal" items={itemsEducacion} alternate></Timeline>
+        <Timeline className="md:hidden" display="vertical" items={itemsEducacion} alternate></Timeline>
       </section>
       <section className="w-full xl:w-[60vw] p-2">
         <h1 className="text-2xl">Experiencia laboral</h1>
         <div className="w-fit mx-auto">
-          <Timeline display="horizontal" items={itemsExperiencia} alternate></Timeline>
+          <Timeline className="hidden md:flex" display="horizontal" items={itemsExperiencia} alternate></Timeline>
+          <Timeline className="md:hidden" display="vertical" items={itemsExperiencia} alternate></Timeline>
         </div>
       </section>
     </main>

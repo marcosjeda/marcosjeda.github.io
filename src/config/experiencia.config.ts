@@ -20,7 +20,7 @@ export const itemsExperiencia = [
     footer: 'Puerto Montt, 2018 - 2020',
   },
   {
-    titulo: 'Sistemas Expertos e Ingeniería de Software',
+    titulo: 'Sistemas Expertos',
     subtitulo: 'Programador Fullstack',
     footer: 'Puerto Montt, 2020 - 2023',
   },
